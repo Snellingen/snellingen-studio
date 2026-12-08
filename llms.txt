@@ -7,11 +7,11 @@
 Squishies is a calm collecting game for iPad and Android. Open boxes, find more than 90 soft squishies, squish them, look after them and play eight small games. Paid once: no ads, no in-app purchases, no tracking.
 
 - Kind: collecting game for children aged 3 to 8
-- Platforms: iPad (iPadOS 17 or later), Android tablets and phones
+- Platforms: iPad (iPadOS 26 or later), Android tablets and phones
 - Languages: Norwegian (bokmål) and English
 - Business model: paid once in the store; no ads, no in-app purchases, no subscriptions
 - Privacy: no accounts, no analytics, no data leaves the device; works offline
-- Status: not released yet (page updated 2026-11-14); coming to the App Store and Google Play
+- Status: not released yet (page updated 2026-12-08); coming to the App Store and Google Play
 - Contact: snellingen.studio@gmail.com
 
 ### What a child does
@@ -28,7 +28,7 @@ Squishies is a calm collecting game for iPad and Android. Open boxes, find more 
 
 **What age is it for?** It is made for children aged 3 to 8. No reading is needed: the buttons are pictures, and a pointing hand shows what to do.
 
-**Which devices does it run on?** iPad (iPadOS 17 or later) and Android tablets and phones.
+**Which devices does it run on?** iPad (iPadOS 26 or later) and Android tablets and phones.
 
 **Does it have ads or in-app purchases?** No. The game is paid for once in the store. It has no ads, no in-app purchases and no subscriptions. The coins in the game are earned by playing and cannot be bought.
 
@@ -42,11 +42,57 @@ Squishies is a calm collecting game for iPad and Android. Open boxes, find more 
 
 **When is it out?** Soon, on the App Store and Google Play. This page will have the links when it is.
 
+## Pinne's Kitchen
+
+Pinne's Kitchen is a calm cooking game for iPad and Android tablets. A young child cooks 18 real meals step by step with Pinne the hedgehog, for six hungry forest friends. Paid once: no ads, no in-app purchases, no tracking.
+
+- Kind: cooking game for children aged 3 to 6
+- Platforms: iPad (iPadOS 26 or later), Android tablets
+- Languages: Norwegian (bokmål), English and Vietnamese, with voice and text
+- Business model: paid once in the store (39 NOK in Norway); no ads, no in-app purchases, no subscriptions
+- Privacy: no accounts, no analytics, no data leaves the device; works offline
+- Status: not released yet (page updated 2026-12-08); coming to the App Store and Google Play
+- Contact: snellingen.studio@gmail.com
+
+### What a child does
+
+- Cook real meals with real steps: Crack the eggs into the bowl. Pour the milk. Whisk. Ladle the batter into the pan and flip the pancake when it is golden. Every step is a movement a small hand can do.
+- Open 18 recipes, one at a time: Pancakes, pizza, waffles, hot chocolate, fruit salad, omelette, cookies, spaghetti, popcorn, ice cream, breakfast toast, lemonade, fruit skewers, muffins, birthday cake, smoothie, burger and vegetable soup. A new recipe opens each time one is cooked.
+- Cook what the guest wishes for: The fox, the bear, the rabbit, the frog, the moose and the owl each ask for something of their own: two blueberries and a strawberry, a pizza with mushrooms, three candles on the cake. Getting it exactly right earns a dance. Getting it differently is fine too: the guest is always happy.
+- Lay the table and serve: Choose where to eat and what goes on the table. Then serve the meal, watch the guest eat it bite by bite, and wash up.
+- Hear the words in three languages: Pinne says every step aloud, and a touch on anything in the kitchen says its name. Change between Norwegian, English and Vietnamese with one tap.
+
+### Questions and answers
+
+**What is Pinne's Kitchen?** Pinne's Kitchen is a cooking game for young children. A child cooks meals step by step with Pinne the hedgehog, lays the table and serves the meal to a forest animal. It is made by Snellingen Studio in Norway.
+
+**What age is it for?** It is made for children aged 3 to 6. No reading is needed: Pinne says every step aloud, and a pointing hand shows the movement.
+
+**Which devices does it run on?** iPad (iPadOS 26 or later) and Android tablets.
+
+**Does it have ads or in-app purchases?** No. The game is paid for once in the store. It has no ads, no in-app purchases and no subscriptions. All 18 recipes are in the game and open by playing.
+
+**What does it cost?** It is paid for once. In Norway the price is 39 kr; in other countries the store shows the price in the local currency.
+
+**Does it collect any data?** No. The game has no accounts and no analytics, and it sends nothing from the device. Progress is saved on the device only.
+
+**Does it need the internet?** No. Once installed, it works fully offline.
+
+**How many recipes are there?** Eighteen, from pancakes and pizza to birthday cake and vegetable soup, for six guests.
+
+**Which languages does it have?** Norwegian, English and Vietnamese, with voice and text.
+
+**When is it out?** Soon, on the App Store and Google Play. This page will have the links when it is.
+
 ## Pages
 
 - [Squishies (English)](https://snellingen.github.io/snellingen-studio/squishies/)
 - [Squishies (norsk)](https://snellingen.github.io/snellingen-studio/squishies/no/)
+- [Pinne's Kitchen (English)](https://snellingen.github.io/snellingen-studio/pinnes-kitchen/)
+- [Pinnes kjøkken (norsk)](https://snellingen.github.io/snellingen-studio/pinnes-kitchen/no/)
 - [Snellingen Studio (English)](https://snellingen.github.io/snellingen-studio/)
 - [Snellingen Studio (norsk)](https://snellingen.github.io/snellingen-studio/no/)
-- [Privacy notice](https://snellingen.github.io/snellingen-studio/squishies/privacy.html)
-- [Support](https://snellingen.github.io/snellingen-studio/squishies/support.html)
+- [Squishies privacy notice](https://snellingen.github.io/snellingen-studio/squishies/privacy.html)
+- [Squishies support](https://snellingen.github.io/snellingen-studio/squishies/support.html)
+- [Pinne's Kitchen privacy notice](https://snellingen.github.io/snellingen-studio/pinnes-kitchen/privacy.html)
+- [Pinne's Kitchen support](https://snellingen.github.io/snellingen-studio/pinnes-kitchen/support.html)
