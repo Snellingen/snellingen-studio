@@ -1,0 +1,44 @@
+:root{color-scheme:light;font-family:ui-rounded,"Avenir Next",system-ui,sans-serif;color:#182c51;background:#f4f9fd;line-height:1.58}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:#164f96;text-underline-offset:.24em;text-decoration-thickness:.09em}
+a:hover{color:#a42368}
+a:focus-visible{outline:3px solid #d02d74;outline-offset:4px}
+nav,footer,.wrap{width:min(100% - 40px,1024px);margin-inline:auto}
+nav,footer{padding:22px 0;display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:.97rem;font-weight:700}
+nav a,footer a{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;color:inherit}
+.brand img{width:40px;height:40px;border-radius:24%}
+nav a:last-child,.lang{background:#fff;padding:6px 14px;border:1px solid #cadcf2;border-radius:99px}
+.hero{display:block;width:100%;height:auto;border-radius:32px;box-shadow:0 9px 0 #dbebf7}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:46px 10px 26px}
+.intro p{margin:0;font-size:1.1rem}
+h1,h2{line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+h1{margin:0;font-size:clamp(2rem,4.3vw,3.2rem)}
+h2{font-size:1.53rem;margin:1.75em 0 .48em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:16px 0 36px}
+figure{border:1px solid #d9e6f4;background:white;box-shadow:0 4px 0 #e1ebf6;margin:0;border-radius:19px;padding:8px}
+figure img{width:100%;height:auto;display:block;border-radius:13px}
+figcaption{line-height:1.45;font-size:1rem;font-weight:650;padding:10px}
+footer{border-top:1px solid #cbdcea;padding-bottom:35px}
+footer span{margin-right:auto;color:#486486;font-size:.9rem}
+.paper{max-width:48rem;background:white;border:1px solid #dde8f6;padding:clamp(20px,5vw,60px);border-radius:22px;box-shadow:0 5px 0 #e2edf9;margin:10px auto 44px;width:calc(100% - 30px)}
+.paper h1{font-size:clamp(2rem,4.3vw,2.8rem)}
+.paper p{margin:.65em 0}
+.paper h2{font-size:1.4rem}
+.paper a{overflow-wrap:anywhere}
+.paper small{color:#486486}
+.paper .links{border-top:1px solid #d2dfed;padding-top:20px;margin-top:32px;display:flex;gap:24px;flex-wrap:wrap}
+#nb:not(:target),#nb:target~#en{display:none}
+@media(max-width:710px){
+  .intro,.grid{grid-template-columns:1fr;gap:19px}
+  .intro{padding:32px 2px 8px}
+  .hero{border-radius:18px}
+  .wrap,nav,footer{width:calc(100% - 28px)}
+  nav,footer{gap:10px 16px;font-size:.92rem}
+  .brand img{width:32px;height:32px}
+  .brand{gap:7px}
+  nav .studio{display:none}
+  footer span{width:100%}
+}
+@media print{nav,footer{display:none}.paper{border:none;box-shadow:none}}
