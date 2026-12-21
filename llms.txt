@@ -2,6 +2,12 @@
 
 > Snellingen Studio is a small Norwegian studio that makes games for young children. Its games are paid for once and have no ads, no in-app purchases, no subscriptions, no accounts and no tracking.
 
+## Beatfari Neon
+
+Beatfari Neon is an offline rhythm game for ages six and up. Tap, hold or slide through 31 songs. Each song has a stage, three levels and three places to start. Listen mode keeps playing with the screen locked.
+
+The game is coming to iPadOS 26 and compatible 64-bit devices with Android 7 or later. It includes English and Norwegian Bokmål. A single purchase includes all the music and levels. The app saves scores and settings locally and collects no personal data.
+
 ## Squishies
 
 Squishies is a calm collecting game for iPad and Android. Open boxes, find more than 90 soft squishies, squish them, look after them and play eight small games. Paid once: no ads, no in-app purchases, no tracking.
@@ -85,6 +91,11 @@ Pinne's Kitchen is a calm cooking game for iPad and Android tablets. A young chi
 **When is it out?** Soon, on the App Store and Google Play. This page will have the links when it is.
 
 ## Pages
+
+- [Beatfari Neon (English)](https://snellingen.github.io/snellingen-studio/beatfari-neon/)
+- [Beatfari Neon (norsk)](https://snellingen.github.io/snellingen-studio/beatfari-neon/no/)
+- [Beatfari Neon privacy](https://snellingen.github.io/snellingen-studio/beatfari-neon/privacy.html)
+- [Beatfari Neon support](https://snellingen.github.io/snellingen-studio/beatfari-neon/support.html)
 
 - [Squishies (English)](https://snellingen.github.io/snellingen-studio/squishies/)
 - [Squishies (norsk)](https://snellingen.github.io/snellingen-studio/squishies/no/)

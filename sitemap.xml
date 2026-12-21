@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://snellingen.github.io/snellingen-studio/</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/no/"/></url>
-<url><loc>https://snellingen.github.io/snellingen-studio/no/</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/no/"/></url>
+<url><loc>https://snellingen.github.io/snellingen-studio/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/no/"/></url>
+<url><loc>https://snellingen.github.io/snellingen-studio/no/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/no/"/></url>
 <url><loc>https://snellingen.github.io/snellingen-studio/squishies/</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/squishies/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/squishies/no/"/></url>
 <url><loc>https://snellingen.github.io/snellingen-studio/squishies/no/</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/squishies/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/squishies/no/"/></url>
 <url><loc>https://snellingen.github.io/snellingen-studio/pinnes-kitchen/</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/pinnes-kitchen/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/pinnes-kitchen/no/"/></url>
@@ -10,4 +10,8 @@
 <url><loc>https://snellingen.github.io/snellingen-studio/squishies/support.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://snellingen.github.io/snellingen-studio/pinnes-kitchen/privacy.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://snellingen.github.io/snellingen-studio/pinnes-kitchen/support.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://snellingen.github.io/snellingen-studio/beatfari-neon/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/beatfari-neon/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/beatfari-neon/no/"/></url>
+<url><loc>https://snellingen.github.io/snellingen-studio/beatfari-neon/no/</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://snellingen.github.io/snellingen-studio/beatfari-neon/"/><xhtml:link rel="alternate" hreflang="nb" href="https://snellingen.github.io/snellingen-studio/beatfari-neon/no/"/></url>
+<url><loc>https://snellingen.github.io/snellingen-studio/beatfari-neon/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://snellingen.github.io/snellingen-studio/beatfari-neon/support.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
